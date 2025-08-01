@@ -1,0 +1,12 @@
+.emoji-search {
+  margin-top: 3rem;
+  text-align: center;
+}
+.output {
+  margin-top: 1rem;
+  font-size: 1.2rem;
+}
+.selected {
+  font-size: 2rem;
+  margin-right: 0.5rem;
+}
